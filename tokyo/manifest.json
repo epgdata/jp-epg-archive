@@ -721,6 +721,45 @@
         "service": 124
       },
       "rows_sha256": "6139e97073202509d3ba229c50ebc2952d1d229c32d1c9007de9986a0982c17e"
+    },
+    {
+      "files": [
+        {
+          "bytes": 4580046,
+          "format": "sqlite+zstd",
+          "path": "tokyo/2026/epg-tokyo-2026-11.r1.sqlite.zst",
+          "sha256": "3bcbd9673187906a3c4373d62e151631a395bb3f559786064b913e61e7dfd280"
+        },
+        {
+          "bytes": 9040794,
+          "format": "csv+zip",
+          "path": "tokyo/2026/epg-tokyo-2026-11.r1.csv.zip",
+          "sha256": "db1b030620928674b8b7fcd5829d863facf20d9f4094135997b4b49b8bb382e7"
+        },
+        {
+          "bytes": 4532316,
+          "format": "parquet:programmes",
+          "path": "tokyo/2026/epg-tokyo-2026-11.r1.programmes.parquet",
+          "sha256": "bcd348df8e61064bf022261b1c75e21521834b6dec8e3e9072029d32776464c3"
+        },
+        {
+          "bytes": 673678,
+          "format": "parquet:aired",
+          "path": "tokyo/2026/epg-tokyo-2026-11.r1.aired.parquet",
+          "sha256": "31822578c838e257cf941767954763f080e2fa9d189eb8cba522aeda0bee0335"
+        }
+      ],
+      "generated_at": "2026-12-02T19:39:47+00:00",
+      "month": "2026-11",
+      "revision": 1,
+      "rows": {
+        "aired": 23375,
+        "attr": 7013,
+        "day_source": 6735,
+        "event": 97919,
+        "service": 124
+      },
+      "rows_sha256": "d3dafdc53be88e7815fa97c23aa6d7ca9c01b75e48c22bd87c3daf3466c315d6"
     }
   ],
   "name": "東京",
